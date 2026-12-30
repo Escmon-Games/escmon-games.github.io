@@ -1,0 +1,37 @@
+@font-face{font-family:"Public Pixel";src:url(letra.woff2) format("woff2");font-display:swap}
+:root{--roca:#211736;--hondo:#150e24;--veta:#32244c;--orilla:#d8c2ec;--lila:#b99fd6;--hueso:#f2f5f7;--gema:#5fe3f4}
+*{box-sizing:border-box}
+html{background:var(--hondo);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--roca);color:#e4dcef;font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--gema);text-underline-offset:.2em}
+a:hover{color:var(--hueso)}
+a:focus-visible{outline:3px solid var(--gema);outline-offset:3px}
+h1,h2,h3,.lema,.marca{font-family:"Public Pixel",ui-monospace,Consolas,monospace;font-weight:400;color:var(--hueso);text-wrap:balance}
+/* Como en el juego, donde esta letra va siempre en mayusculas. */
+h1,h2,.lema,.marca,.arriba a{text-transform:uppercase}
+.ancho{width:min(100% - 2.5rem,60rem);margin-inline:auto}
+.texto{width:min(100% - 2.5rem,42rem);margin-inline:auto}
+/* La repisa donde se paran los personajes. */
+.repisa{height:16px;background:linear-gradient(var(--orilla) 0 3px,#9a80b8 3px 6px,#665084 6px 11px,#493766 11px 13px,var(--veta) 13px 16px)}
+.portada{background:var(--hondo)}
+.portada h1{margin:0;line-height:0}
+.portada img{display:block;width:100%;max-width:1024px;height:auto;margin-inline:auto;image-rendering:pixelated}
+.lema{font-size:clamp(1.05rem,.8rem + 1.25vw,1.6rem);line-height:1.7;margin:3rem 0 1.25rem;max-width:40ch}
+.capturas{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2.75rem 0 4rem;padding:0;list-style:none}
+.capturas img{display:block;width:100%;height:auto;border:3px solid var(--veta)}
+@media(max-width:44rem){.capturas{grid-template-columns:1fr}.lema{margin-top:2.25rem}}
+footer{background:var(--hondo)}
+footer .ancho{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:baseline;padding-block:2rem 2.5rem}
+.marca{margin:0 auto 0 0;font-size:1rem}
+.arriba{background:var(--hondo)}
+.arriba a{display:flex;align-items:center;gap:.9rem;padding-block:1rem;color:var(--hueso);text-decoration:none;font-family:"Public Pixel",ui-monospace,Consolas,monospace;font-size:.85rem}
+.arriba img{width:44px;height:44px;image-rendering:pixelated}
+.politica{padding-block:2.5rem 4rem}
+.politica h1{font-size:clamp(1.25rem,1rem + 1.6vw,1.9rem);line-height:1.5;margin:0 0 .75rem}
+.politica h2{font-size:1.05rem;line-height:1.6;margin:3rem 0 .75rem}
+.politica h3{font:600 1.0625rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:1.75rem 0 .5rem}
+.politica p,.politica ul{margin:0 0 1rem}
+.politica ul{padding-left:1.25rem}
+.politica li{margin-bottom:.4rem}
+.politica li::marker{color:var(--lila)}
+.fecha{color:var(--lila)}
